@@ -137,6 +137,11 @@ void init_settings() {
         hideMGEnvLevel = HideMGEnvLevel::Disabled;
     }
 
+    // Modified by NatzxDev, 2026-12-26. OrityGL: shader cache on unless config.json sets 0
+    if (maxGlslCacheSize == 0 && config_get_int("maxGlslCacheSize") != 0) {
+        maxGlslCacheSize = 30 * 1024 * 1024;
+    }
+
     AngleMode finalAngleMode = AngleMode::Disabled;
     std::string gpuString = getGPUInfo();
     const char* gpu_cstr = gpuString.c_str();
