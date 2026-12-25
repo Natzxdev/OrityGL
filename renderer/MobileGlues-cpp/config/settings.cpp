@@ -18,6 +18,8 @@ global_settings_t global_settings;
 
 // Defined in the multi-draw section below; called at the end of init_settings().
 static void parse_multidraw_orders();
+// Modified by NatzxDev, 2026-12-26: experimental PowerVR multidraw default (OrityGL).
+static bool md_is_powervr = false;
 
 void init_settings() {
 #if defined(__APPLE__)
@@ -145,6 +147,7 @@ void init_settings() {
     AngleMode finalAngleMode = AngleMode::Disabled;
     std::string gpuString = getGPUInfo();
     const char* gpu_cstr = gpuString.c_str();
+    md_is_powervr = gpuString.find("PowerVR") != std::string::npos;
     LOG_D("GPU: %s", gpu_cstr ? gpu_cstr : "(unknown)")
 
     int hasVk12 = hasVulkan12();
@@ -535,7 +538,8 @@ static void parse_multidraw_orders() {
     md_order_item_t global_items[MD_BACKEND_COUNT + 1];
     int global_count = 0;
 
-    const std::string raw_global = md_config_string("multidrawOrder");
+    std::string raw_global = md_config_string("multidrawOrder");
+    if (raw_global.empty() && md_is_powervr) raw_global = "basevertex,native,multiindirect,indirect,unroll";
     if (!raw_global.empty()) {
         global_count =
             md_parse_order_list("multidrawOrder", raw_global, true, global_items, MD_BACKEND_COUNT + 1);

@@ -412,7 +412,7 @@ const GLubyte* glGetString(GLenum name) {
                     versionString += " §4§l(" + defaultVersion.toString() + ") OrityGL§r ";
                 }
 
-                versionString += "0.5.0";
+                versionString += "0.6.0-beta";
 #if PATCH != 0
                 versionString += "." + std::to_string(PATCH);
 #endif
