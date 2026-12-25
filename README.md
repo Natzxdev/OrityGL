@@ -65,10 +65,8 @@ Requires OpenGL ES 3.x and a launcher with renderer plugin support. / Butuh Open
 [LICENSE](LICENSE) · [TERMS](TERMS.md) · [SHIELD](SHIELD.md) · [NOTICE](NOTICE)
 
 ## Library / Pustaka
-
-OrityGL uses the unmodified [MobileGlues](https://github.com/MobileGL-Dev/MobileGlues) 2.0.1.1 library (LGPL-2.1), Copyright its authors. The OrityGL license and the rules above do not apply to that library.
-
-OrityGL memakai pustaka MobileGlues 2.0.1.1 tanpa modifikasi (LGPL-2.1). Lisensi OrityGL dan aturan di atas tidak berlaku untuk pustaka tersebut.
+OrityGL's renderer (`renderer/`) is a fork of [MobileGlues](https://github.com/MobileGL-Dev/MobileGlues), Copyright (c) 2025-2026 MobileGL-Dev, LGPL-2.1, modified by NatzxDev ([changes](renderer/CHANGES.md)).
+Renderer OrityGL adalah fork MobileGlues (LGPL-2.1) yang dimodifikasi NatzxDev. Forking? Read [FORK_TERMS](FORK_TERMS.md).
 
 ---
 

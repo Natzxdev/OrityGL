@@ -1,0 +1,3 @@
+# Changes from MobileGlues (LGPL-2.1)
+- 2026-12-26, NatzxDev: CMakeLists.txt condition fixed so -O3 and --gc-sections apply.
+- 2026-12-26, NatzxDev: removed upstream .github and .gitmodules.
