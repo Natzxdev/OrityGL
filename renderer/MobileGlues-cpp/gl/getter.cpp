@@ -1,3 +1,4 @@
+// Modified by NatzxDev, 2026-12-26: OrityGL name and version in GL_VERSION.
 // MobileGlues - gl/getter.cpp
 // Copyright (c) 2025-2026 MobileGL-Dev
 // Licensed under the GNU Lesser General Public License v2.1:
@@ -405,13 +406,13 @@ const GLubyte* glGetString(GLenum name) {
             versionString = GLVersion.toString();
             if (global_settings.hide_mg_env_level == HideMGEnvLevel::Disabled) {
                 if (GLVersion.toInt(2) == DEFAULT_GL_VERSION) {
-                    versionString += " MobileGlues ";
+                    versionString += " OrityGL ";
                 } else {
                     Version defaultVersion = Version(DEFAULT_GL_VERSION);
-                    versionString += " §4§l(" + defaultVersion.toString() + ") MobileGlues§r ";
+                    versionString += " §4§l(" + defaultVersion.toString() + ") OrityGL§r ";
                 }
 
-                versionString += std::to_string(MAJOR) + "." + std::to_string(MINOR) + "." + std::to_string(REVISION);
+                versionString += "0.5.0";
 #if PATCH != 0
                 versionString += "." + std::to_string(PATCH);
 #endif
