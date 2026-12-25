@@ -1,0 +1,8 @@
+/*
+ * OrityGL - Copyright (c) 2026 NatzxDev (https://github.com/Natzxdev). All rights reserved.
+ * SPDX-License-Identifier: LicenseRef-OGL-1.0
+ */
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+rootProject.name = "OrityGL"
+include ":app"

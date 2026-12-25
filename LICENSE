@@ -1,0 +1,82 @@
+ORITYGL PUBLIC LICENSE 1.0 (OGL-1.0)
+Copyright (c) 2026 NatzxDev (https://github.com/Natzxdev). All rights reserved.
+Source-available. This is NOT the MIT License.
+
+1. Definitions / Definisi
+
+EN: "Software" means OrityGL: source code, binaries, APKs, documentation, name and logo. "Author" means NatzxDev. "You" means anyone who uses, copies, modifies or shares the Software. "Fork" means any copy or derivative work. "Sell" means obtaining money or other value in exchange for access to the Software or a Fork, including paid downloads, paywalls, subscriptions, paid keys, ad-locked or shortlink-monetized downloads, and bundling into a paid product or service.
+
+ID: "Perangkat Lunak" berarti OrityGL: kode sumber, biner, APK, dokumentasi, nama dan logo. "Pencipta" berarti NatzxDev. "Anda" berarti siapa pun yang memakai, menyalin, mengubah atau menyebarkan. "Fork" berarti salinan atau karya turunan apa pun. "Menjual" berarti memperoleh uang atau nilai lain sebagai ganti akses, termasuk unduhan berbayar, paywall, langganan, kunci berbayar, unduhan terkunci iklan atau shortlink berbayar, dan digabung ke produk atau jasa berbayar.
+
+2. Grant / Pemberian izin
+
+EN: Subject to all terms below, you may use, study, modify and redistribute the Software free of charge. Every right not expressly granted is reserved by the Author.
+
+ID: Dengan tunduk pada seluruh ketentuan di bawah, Anda boleh memakai, mempelajari, mengubah dan menyebarkan Perangkat Lunak secara gratis. Semua hak yang tidak diberikan secara tegas tetap milik Pencipta.
+
+3. No selling / Dilarang menjual
+
+EN: You may not Sell the Software or any Fork, in whole or in part, directly or indirectly. Donations to the original Author are not selling.
+
+ID: Anda dilarang Menjual Perangkat Lunak atau Fork, seluruh atau sebagian, langsung maupun tidak langsung. Donasi kepada Pencipta asli bukan penjualan.
+
+4. Mandatory attribution / Atribusi wajib
+
+EN: Every Fork, redistribution, release page, video description that offers a download, and in-app About screen must visibly show: "Based on OrityGL by NatzxDev", https://github.com/Natzxdev and https://github.com/Natzxdev/OrityGL. Keep all copyright headers, LICENSE, TERMS.md, SHIELD.md and NOTICE.
+
+ID: Setiap Fork, penyebaran ulang, halaman rilis, deskripsi video yang menyediakan unduhan, dan layar Tentang di aplikasi wajib menampilkan jelas: "Berbasis OrityGL karya NatzxDev", https://github.com/Natzxdev dan https://github.com/Natzxdev/OrityGL. Pertahankan semua header hak cipta, LICENSE, TERMS.md, SHIELD.md dan NOTICE.
+
+5. Source availability / Ketersediaan sumber
+
+EN: Anyone who distributes a modified version must publish its complete corresponding source, free of charge, under this same license, with a list of changes and dates.
+
+ID: Siapa pun yang menyebarkan versi modifikasi wajib menerbitkan kode sumber lengkapnya, gratis, di bawah lisensi yang sama, disertai daftar perubahan dan tanggalnya.
+
+6. Name, logo and identity / Nama, logo dan identitas
+
+EN: The name OrityGL, the logo, the package name com.natzxdev.oritygl and the Author's signing identity are not licensed to Forks. Forks must use a different name, logo and package name and must not claim to be official.
+
+ID: Nama OrityGL, logo, nama paket com.natzxdev.oritygl dan identitas tanda tangan Pencipta tidak dilisensikan kepada Fork. Fork wajib memakai nama, logo dan nama paket berbeda serta dilarang mengaku resmi.
+
+7. Donation links / Tautan donasi
+
+EN: You may not remove, hide or replace the Author's donation link (https://sociabuzz.com/natzxdev/give) in the Software or a Fork. A Fork may add its own link only if clearly labelled as belonging to the fork maintainer.
+
+ID: Anda dilarang menghapus, menyembunyikan atau mengganti tautan donasi Pencipta (https://sociabuzz.com/natzxdev/give). Fork boleh menambah tautannya sendiri hanya bila diberi label jelas milik pengelola fork.
+
+8. No abuse / Dilarang disalahgunakan
+
+EN: You may not add malware, spyware, miners, trackers, credential or account theft, forced ads or hidden network activity, nor use the Software to cheat in games or to bypass game licensing.
+
+ID: Dilarang menambahkan malware, spyware, miner, pelacak, pencurian akun atau kata sandi, iklan paksa atau aktivitas jaringan tersembunyi, serta memakainya untuk cheat atau mengakali lisensi game.
+
+9. Contributions / Kontribusi
+
+EN: By submitting a contribution you confirm you have the right to submit it and you grant the Author a perpetual, worldwide, royalty-free, irrevocable right to use, modify, sublicense and relicense it.
+
+ID: Dengan mengirim kontribusi Anda menyatakan berhak mengirimnya dan memberi Pencipta hak abadi, sedunia, bebas royalti dan tidak dapat dicabut untuk memakai, mengubah, mensublisensikan dan melisensikan ulang.
+
+10. Termination / Pengakhiran
+
+EN: Any breach ends your rights automatically. You must stop distributing and remove published copies. Rights return only if you fix the breach within 14 days of notice; repeat breaches end them permanently. The Author may file takedown requests (including DMCA) and pursue remedies allowed by law.
+
+ID: Setiap pelanggaran mengakhiri hak Anda secara otomatis. Anda wajib berhenti menyebarkan dan menghapus salinan terbit. Hak pulih hanya bila diperbaiki dalam 14 hari sejak pemberitahuan; pelanggaran berulang mengakhirinya permanen. Pencipta dapat mengajukan takedown (termasuk DMCA) dan menempuh upaya hukum yang tersedia.
+
+11. Third parties / Pihak ketiga
+
+EN: Third-party components keep their own licenses, which prevail for those parts. OrityGL is not affiliated with or endorsed by Mojang or Microsoft.
+
+ID: Komponen pihak ketiga tetap memakai lisensinya sendiri yang berlaku untuk bagian tersebut. OrityGL tidak berafiliasi dengan atau didukung Mojang maupun Microsoft.
+
+12. No warranty; liability / Tanpa jaminan; tanggung jawab
+
+EN: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY LAW THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGE, DATA LOSS, DEVICE DAMAGE OR ACCOUNT ACTION ARISING FROM THE SOFTWARE.
+
+ID: PERANGKAT LUNAK DISEDIAKAN "APA ADANYA" TANPA JAMINAN APA PUN. SEJAUH DIIZINKAN HUKUM, PENCIPTA TIDAK BERTANGGUNG JAWAB ATAS KLAIM, KERUGIAN, KEHILANGAN DATA, KERUSAKAN PERANGKAT ATAU TINDAKAN TERHADAP AKUN.
+
+13. General / Umum
+
+EN: Indonesian law governs, without limiting mandatory local rights. If one clause is unenforceable the rest remain. Not enforcing a right is not a waiver. Only written permission from the Author changes these terms. If the two languages differ, the English text prevails.
+
+ID: Berlaku hukum Indonesia tanpa mengurangi hak wajib setempat. Jika satu pasal tidak dapat diberlakukan, pasal lain tetap berlaku. Tidak menegakkan hak bukan berarti melepasnya. Hanya izin tertulis Pencipta yang dapat mengubah ketentuan. Jika kedua bahasa berbeda, teks Inggris yang berlaku.
+

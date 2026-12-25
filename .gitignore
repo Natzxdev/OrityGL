@@ -1,0 +1,6 @@
+# OrityGL - Copyright (c) 2026 NatzxDev (https://github.com/Natzxdev). All rights reserved.
+# SPDX-License-Identifier: LicenseRef-OGL-1.0
+.gradle/
+build/
+*.apk
+*.jks
