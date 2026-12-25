@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- OrityGL - Copyright (c) 2026 NatzxDev (https://github.com/Natzxdev). All rights reserved. | SPDX-License-Identifier: LicenseRef-OGL-1.0 -->
+<!-- OrityGL - Copyright (c) 2026 NatzxDev (https://github.com/Natzxdev). All rights reserved. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application android:label="OrityGL" android:icon="@drawable/logo">
+    <application android:label="OrityGL" android:icon="@drawable/logo" android:extractNativeLibs="true">
+        <meta-data android:name="fclPlugin" android:value="true" />
+        <meta-data android:name="zalithRendererPlugin" android:value="true" />
+        <meta-data android:name="des" android:value="OrityGL" />
+        <meta-data android:name="renderer" android:value="OrityGL:libmobileglues.so:libmobileglues.so" />
+        <meta-data android:name="boatEnv" android:value="LIBGL_ES=3:LIBGL_EGL=libmobileglues.so" />
+        <meta-data android:name="pojavEnv" android:value="POJAV_RENDERER=opengles3:POJAVEXEC_EGL=libmobileglues.so:LIBGL_EGL=libmobileglues.so:LIBGL_ES=3" />
+        <meta-data android:name="minMCVer" android:value="1.20" />
         <activity android:name=".MainActivity" android:exported="true" android:theme="@android:style/Theme.Material.NoActionBar">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

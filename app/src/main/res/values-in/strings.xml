@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- OrityGL - Copyright (c) 2026 NatzxDev (https://github.com/Natzxdev). All rights reserved. | SPDX-License-Identifier: LicenseRef-OGL-1.0 -->
 <resources>
-    <string name="status">Versi awal: renderer belum siap dipakai.</string>
+    <string name="status">Pilih OrityGL di daftar renderer launcher.</string>
     <string name="unknown">Tidak terdeteksi</string>
     <string name="gpu">GPU: %1$s</string>
     <string name="gles">OpenGL ES: %1$s</string>
     <string name="donate">Donasi ke NatzxDev</string>
     <string name="repo">Buka repo GitHub</string>
-    <string name="credit">© 2026 NatzxDev · github.com/Natzxdev · Dilarang dijual</string>
+    <string name="credit">© 2026 NatzxDev · github.com/Natzxdev · Dilarang dijual\nRenderer library: MobileGlues (LGPL-2.1)</string>
 </resources>

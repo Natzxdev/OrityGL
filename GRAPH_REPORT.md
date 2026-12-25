@@ -5,4 +5,4 @@
 - app/src/main/res/values, values-in: EN, ID strings
 - .github/workflows/build.yml: APK build
 - LICENSE, TERMS.md, SHIELD.md, NOTICE: legal
-- Renderer core: not written yet
+- Renderer core: prebuilt library fetched by build.yml
